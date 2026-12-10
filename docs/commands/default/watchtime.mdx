@@ -1,0 +1,50 @@
+---
+title: "!watchtime"
+description: "The !watchtime default command shows how long a user has spent in chat while the stream was live, for the sender or an optional username."
+---
+
+Returns how long a user has spent in the channel's chat while the stream was live. Users Fossabot has not seen in chat yet have a watchtime of `0 seconds`.
+
+#### Parameters
+
+This command takes **one** *optional* parameter that is a **username** to check the watchtime of. Defaults to the command sender if not provided.
+
+#### Example Output
+
+* `!watchtime`
+
+    ```
+    UserName has spent 3 days and 4 hours watching ChannelName
+    ```
+
+* `!watchtime username`
+
+    ```
+    UserName has spent 12 hours and 30 minutes watching ChannelName
+    ```
+
+#### Error Output
+
+* In case an invalid username is provided, returns the following:
+
+    ```
+    Error: Invalid username
+    ```
+
+* In case the user is not found, returns the following:
+
+    ```
+    Error: User not found
+    ```
+
+* In case the Twitch API returns an error, returns the following:
+
+    ```
+    Error: Twitch API returned an error.
+    ```
+
+* In case the watchtime could not be fetched, returns the following:
+
+    ```
+    Error: Something went wrong, please try again later.
+    ```
