@@ -97,7 +97,8 @@
               "commands/default/accountage",
               "commands/default/accountdate",
               "commands/default/followage",
-              "commands/default/followdate"
+              "commands/default/followdate",
+              "commands/default/watchtime"
             ]
           },
           {
