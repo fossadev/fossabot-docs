@@ -22,6 +22,16 @@ This command takes **one** *required* parameter:
     Aiden has started a poll to remove UserName from chat. Vote in chat by typing VoteYea or VoteNay!
     ```
 
+#### Countdown Messages
+
+While the vote kick is running, Fossabot reminds chat how long is left to vote:
+
+```
+Vote to kick UserName is in progress! Type VoteYea or VoteNay to vote. (Vote ends in 23s)
+```
+
+Reminders stop as soon as the vote ends, including when enough people vote to kick before time runs out.
+
 #### Error Output
 
 * In case no username is provided, returns the following:
