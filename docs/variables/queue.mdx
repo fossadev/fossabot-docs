@@ -2,7 +2,7 @@
 title: "$(queue)"
 ---
 
-Returns information about the channel's current viewer queue, such as its title, how many people are waiting, who is up next, and where a user is in line.
+Returns information about the channel's current viewer queue, such as its title, how many people are waiting, who is up next, where a user is in line, and a link to the queue's public page.
 
 ## Example Usage
 
@@ -52,6 +52,18 @@ Returns information about the channel's current viewer queue, such as its title,
 
     ```
     @Aiden you are #3 in line.
+    ```
+
+* A command with the name `!queue` and a response of the following:
+
+    ```
+    See who's waiting to play: $(queue.url)
+    ```
+
+    If triggered, could return the following response:
+
+    ```
+    See who's waiting to play: https://fossabot.com/channelname/viewerqueue
     ```
 
 ## $(queue.title)
@@ -176,4 +188,20 @@ This variable takes **one** *optional* parameter, the **username** of the user t
 
     ```
     [Error: fossabot isn't in the queue.]
+    ```
+
+## $(queue.url)
+
+Returns a link to the channel's public viewer queue page, where viewers can see who is up next and who is waiting.
+
+#### Parameters
+
+This variable does not take any parameters.
+
+#### Example Output
+
+* `$(queue.url)`
+
+    ```
+    https://fossabot.com/channelname/viewerqueue
     ```
