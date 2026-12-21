@@ -1,0 +1,207 @@
+---
+title: "$(queue)"
+---
+
+Returns information about the channel's current viewer queue, such as its title, how many people are waiting, who is up next, where a user is in line, and a link to the queue's public page.
+
+## Example Usage
+
+* A command with the name `!queueinfo` and a response of the following:
+
+    ```
+    The $(queue.title) queue has $(queue.waiting_count) people waiting!
+    ```
+
+    If triggered, could return the following response:
+
+    ```
+    The League queue has 12 people waiting!
+    ```
+
+* A command with the name `!queuesize` and a response of the following:
+
+    ```
+    There are $(queue.waiting_count) people waiting to play!
+    ```
+
+    If triggered, could return the following response:
+
+    ```
+    There are 12 people waiting to play!
+    ```
+
+* A command with the name `!playing` and a response of the following:
+
+    ```
+    Currently playing: $(queue.current_players)
+    ```
+
+    If triggered, could return the following response:
+
+    ```
+    Currently playing: Aiden, Fossabot
+    ```
+
+* A command with the name `!where` and a response of the following:
+
+    ```
+    @$(sender) you are #$(queue.position) in line.
+    ```
+
+    If triggered, could return the following response:
+
+    ```
+    @Aiden you are #3 in line.
+    ```
+
+* A command with the name `!queue` and a response of the following:
+
+    ```
+    See who's waiting to play: $(queue.url)
+    ```
+
+    If triggered, could return the following response:
+
+    ```
+    See who's waiting to play: https://fossabot.com/channelname/viewerqueue
+    ```
+
+## $(queue.title)
+
+Returns the title of the queue that is currently running.
+
+#### Parameters
+
+This variable does not take any parameters.
+
+#### Example Output
+
+* `$(queue.title)`
+
+    ```
+    League
+    ```
+
+#### Error Output
+
+* In case there is no queue running, returns the following:
+
+    ```
+    [Error: There's no queue running right now.]
+    ```
+
+## $(queue.waiting_count)
+
+Returns the number of people waiting in the queue. People who are up next are not counted.
+
+#### Parameters
+
+This variable does not take any parameters.
+
+#### Example Output
+
+* `$(queue.waiting_count)`
+
+    ```
+    12
+    ```
+
+* `$(queue.waiting_count)` *(no queue is running)*
+
+    ```
+    0
+    ```
+
+## $(queue.current_players)
+
+Returns the people who are up next, in order, separated by commas.
+
+#### Parameters
+
+This variable does not take any parameters.
+
+#### Example Output
+
+* `$(queue.current_players)`
+
+    ```
+    Aiden, Fossabot
+    ```
+
+* `$(queue.current_players)` *(nobody is up next)*
+
+    ```
+    Nobody is up next.
+    ```
+
+#### Error Output
+
+* In case there is no queue running, returns the following:
+
+    ```
+    [Error: There's no queue running right now.]
+    ```
+
+## $(queue.position)
+
+Returns a user's position in the queue's waiting list, starting from `1`. If the user has already been picked and is up next, returns `up next`.
+
+#### Parameters
+
+This variable takes **one** *optional* parameter, the **username** of the user to look up. If no username is given, the user who triggered the command is used.
+
+#### Example Output
+
+* `$(queue.position)` *(sender: Aiden)*
+
+    ```
+    3
+    ```
+
+* `$(queue.position fossabot)`
+
+    ```
+    1
+    ```
+
+* `$(queue.position $(1))` *(message: `!where fossabot`, where fossabot has been picked)*
+
+    ```
+    up next
+    ```
+
+#### Error Output
+
+* In case there is no queue running, returns the following:
+
+    ```
+    [Error: There's no queue running right now.]
+    ```
+
+* In case the user who triggered the command is not in the queue, returns the following:
+
+    ```
+    [Error: You're not in the queue.]
+    ```
+
+* In case the given user is not in the queue, returns the following:
+
+    ```
+    [Error: fossabot isn't in the queue.]
+    ```
+
+## $(queue.url)
+
+Returns a link to the channel's public viewer queue page, where viewers can see who is up next and who is waiting.
+
+#### Parameters
+
+This variable does not take any parameters.
+
+#### Example Output
+
+* `$(queue.url)`
+
+    ```
+    https://fossabot.com/channelname/viewerqueue
+    ```
