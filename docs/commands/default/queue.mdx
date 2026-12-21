@@ -1,9 +1,9 @@
 ---
 title: "!queue"
-description: "The !queue default command lists the first five viewers waiting in the channel's viewer queue and how many more are behind them."
+description: "The !queue default command replies in chat with a link to the channel's viewer queue page. It takes no parameters."
 ---
 
-Lists the next viewers waiting in the channel's viewer queue, in order. It names up to five viewers, then says how many more are waiting. Viewers who have already been picked are not listed.
+Provides a link to the channel's viewer queue page, where viewers can see who is up next and who is waiting.
 
 #### Parameters
 
@@ -14,25 +14,5 @@ This command does not take any parameters.
 * `!queue`
 
     ```
-    League queue: UserA, UserB, UserC
-    ```
-
-* `!queue` *(more than five viewers waiting)*
-
-    ```
-    League queue: UserA, UserB, UserC, UserD, UserE and 3 more
-    ```
-
-* `!queue` *(nobody waiting)*
-
-    ```
-    Nobody is waiting in the League queue.
-    ```
-
-#### Error Output
-
-* In case there is no queue running, returns the following:
-
-    ```
-    There's no queue running right now.
+    The viewer queue is available at: https://fossabot.com/channelname/viewerqueue
     ```
