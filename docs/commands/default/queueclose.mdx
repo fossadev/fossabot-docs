@@ -1,0 +1,34 @@
+---
+title: "!queueclose"
+description: "The !queueclose default command closes the channel's viewer queue to new viewers. Only broadcasters and moderators can use it."
+---
+
+Closes the channel's viewer queue so new viewers can't join. Viewers already in the queue stay in it, and you can reopen the queue with [!queueopen](/commands/default/queueopen).
+
+This command is only available to **Broadcasters** and **Moderators**.
+
+#### Parameters
+
+This command does not take any parameters.
+
+#### Example Output
+
+* `!queueclose`
+
+    ```
+    The League queue is closed.
+    ```
+
+#### Error Output
+
+* In case there is no queue running, returns the following:
+
+    ```
+    There's no queue running right now.
+    ```
+
+* In case the queue is already closed, returns the following:
+
+    ```
+    The League queue is already closed.
+    ```

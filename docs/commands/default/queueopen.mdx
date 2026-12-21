@@ -1,0 +1,54 @@
+---
+title: "!queueopen"
+description: "The !queueopen default command starts a viewer queue with an optional title, or reopens a closed one. Only broadcasters and moderators can use it."
+---
+
+Starts a viewer queue with an optional title, or reopens the current queue if it is closed.
+
+This command is only available to **Broadcasters** and **Moderators**.
+
+#### Parameters
+
+This command takes **one** *optional* parameter that is the **title** of the new queue, up to 100 characters. If no title is provided, the queue uses your default queue title.
+
+A title can only be given when starting a new queue. To reopen a closed queue, use the command without a title.
+
+#### Example Output
+
+* `!queueopen Mario Kart`
+
+    ```
+    The Mario Kart queue is open.
+    ```
+
+* `!queueopen` *(the current queue is closed)*
+
+    ```
+    The League queue is open again.
+    ```
+
+#### Error Output
+
+* In case no title is provided and there is no default title, returns the following:
+
+    ```
+    Give the queue a title: !queueopen <title>
+    ```
+
+* In case the title is longer than 100 characters, returns the following:
+
+    ```
+    The title can be at most 100 characters.
+    ```
+
+* In case a title is provided while a queue is already running, returns the following:
+
+    ```
+    A queue is already running, end it from the dashboard first.
+    ```
+
+* In case the queue is already open, returns the following:
+
+    ```
+    The League queue is already open.
+    ```
