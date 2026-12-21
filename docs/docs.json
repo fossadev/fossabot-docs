@@ -139,6 +139,20 @@
             ]
           },
           {
+            "group": "Viewer Queue",
+            "pages": [
+              "commands/default/join",
+              "commands/default/leave",
+              "commands/default/position",
+              "commands/default/queue",
+              "commands/default/queueopen",
+              "commands/default/queueclose",
+              "commands/default/queuenext",
+              "commands/default/queuerandom",
+              "commands/default/queueremove"
+            ]
+          },
+          {
             "group": "Management",
             "pages": [
               "commands/default/addcmd",

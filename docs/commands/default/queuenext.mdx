@@ -1,0 +1,46 @@
+---
+title: "!queuenext"
+description: "The !queuenext default command picks the next viewers in line from the channel's viewer queue and moves them up next. Only broadcasters and moderators can use it."
+---
+
+Picks the next viewers in line from the channel's viewer queue and moves them up next. The reply mentions each picked viewer.
+
+This command is only available to **Broadcasters** and **Moderators**.
+
+#### Parameters
+
+This command takes **one** *optional* parameter that is the **number** of viewers to pick, from 1 to 10. Defaults to 1 if not provided. Numbers above 10 pick 10 viewers.
+
+#### Example Output
+
+* `!queuenext`
+
+    ```
+    Up next: @UserA
+    ```
+
+* `!queuenext 2`
+
+    ```
+    Up next: @UserD, @UserB
+    ```
+
+#### Error Output
+
+* In case the parameter is not a number, returns the following:
+
+    ```
+    Usage: !queuenext [count]
+    ```
+
+* In case there is no queue running, returns the following:
+
+    ```
+    There's no queue running right now.
+    ```
+
+* In case nobody is waiting in the queue, returns the following:
+
+    ```
+    Nobody is waiting in the queue.
+    ```

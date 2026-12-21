@@ -1,0 +1,32 @@
+---
+title: "!leave"
+description: "The !leave default command removes the sender from the channel's viewer queue. It takes no parameters."
+---
+
+Leaves the channel's viewer queue.
+
+#### Parameters
+
+This command does not take any parameters.
+
+#### Example Output
+
+* `!leave`
+
+    ```
+    You left the League queue.
+    ```
+
+#### Error Output
+
+* In case there is no queue running, returns the following:
+
+    ```
+    There's no queue running right now.
+    ```
+
+* In case the user is not in the queue, returns the following:
+
+    ```
+    You're not in the queue.
+    ```

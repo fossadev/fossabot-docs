@@ -1,0 +1,42 @@
+---
+title: "!queueremove"
+description: "The !queueremove default command removes a viewer from the channel's viewer queue by username. Only broadcasters and moderators can use it."
+---
+
+Removes a viewer from the channel's viewer queue.
+
+This command is only available to **Broadcasters** and **Moderators**.
+
+#### Parameters
+
+This command takes **one** *required* parameter:
+
+1. **Username** - The username of the viewer to remove
+
+#### Example Output
+
+* `!queueremove username`
+
+    ```
+    Removed UserName from the League queue.
+    ```
+
+#### Error Output
+
+* In case no username is provided, returns the following:
+
+    ```
+    Usage: !queueremove <user>
+    ```
+
+* In case there is no queue running, returns the following:
+
+    ```
+    There's no queue running right now.
+    ```
+
+* In case the user is not in the queue, returns the following:
+
+    ```
+    username isn't in the queue.
+    ```
