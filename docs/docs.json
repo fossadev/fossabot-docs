@@ -187,6 +187,7 @@
             "pages": [
               "variables/channel",
               "variables/chatters",
+              "variables/queue",
               "variables/game",
               "variables/gamesplayed",
               "variables/title",
