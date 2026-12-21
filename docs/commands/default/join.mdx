@@ -1,0 +1,68 @@
+---
+title: "!join"
+description: "The !join default command adds the sender to the channel's viewer queue, with an optional message, and replies with their position in line."
+---
+
+Joins the channel's viewer queue and replies with your position in line.
+
+#### Parameters
+
+This command takes **one** *optional* parameter that is a **message** to join the queue with. The queue can be set to require a message.
+
+#### Example Output
+
+* `!join`
+
+    ```
+    You're #5 in the League queue.
+    ```
+
+* `!join I play support`
+
+    ```
+    You're #6 in the League queue.
+    ```
+
+#### Error Output
+
+* In case there is no queue running, returns the following:
+
+    ```
+    There's no queue running right now.
+    ```
+
+* In case the queue is closed, returns the following:
+
+    ```
+    The queue is closed right now.
+    ```
+
+* In case the queue is full, returns the following:
+
+    ```
+    The queue is full.
+    ```
+
+* In case the user is already in the queue, returns the following:
+
+    ```
+    You're already in the queue.
+    ```
+
+* In case the user already joined this queue and it does not allow joining again, returns the following:
+
+    ```
+    You can't join this queue again.
+    ```
+
+* In case the queue is limited to certain roles and the user has none of them, returns the following:
+
+    ```
+    You don't have a role that can join this queue.
+    ```
+
+* In case the queue requires a message and none is provided, returns the following:
+
+    ```
+    Add a message to join the queue: !join <message>
+    ```

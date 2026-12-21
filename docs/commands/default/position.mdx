@@ -1,0 +1,38 @@
+---
+title: "!position"
+description: "The !position default command shows the sender's place in the channel's viewer queue, or that they are up next. It takes no parameters."
+---
+
+Shows your place in the channel's viewer queue. If you have already been picked, it says that you are up next.
+
+#### Parameters
+
+This command does not take any parameters.
+
+#### Example Output
+
+* `!position`
+
+    ```
+    You're #4 in line for the League queue.
+    ```
+
+* `!position` *(the sender has been picked)*
+
+    ```
+    You're up next in the League queue!
+    ```
+
+#### Error Output
+
+* In case there is no queue running, returns the following:
+
+    ```
+    There's no queue running right now.
+    ```
+
+* In case the user is not in the queue, returns the following:
+
+    ```
+    You're not in the queue.
+    ```
