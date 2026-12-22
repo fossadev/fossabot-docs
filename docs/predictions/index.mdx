@@ -1,0 +1,63 @@
+---
+title: "Predictions"
+description: "Run Twitch predictions from your dashboard, and save the ones you use often as presets."
+---
+
+To run [predictions](https://help.twitch.tv/s/article/channel-points-predictions) on your channel, go to **Modules** > **Predictions** on your dashboard.
+
+![The Predictions page, with a running prediction on the left and saved presets on the right](/img/predictions/overview.png)
+
+## Start a prediction
+
+1. Click **Start prediction** at the top of the page.
+2. Fill in the title and the outcomes.
+3. Pick how long viewers have to predict, from 30 seconds to 30 minutes.
+4. Click **Start**.
+
+![Filling in a title and two outcomes, then starting the prediction](/img/predictions/start-prediction.gif)
+
+| Option | Limit |
+| --- | --- |
+| Title | Up to 45 characters |
+| Outcomes | 2 to 10, with up to 25 characters each |
+
+## Manage a running prediction
+
+The page shows the points and viewers on each outcome as they come in, including for predictions started on Twitch.
+
+- **Close** stops viewers from predicting before the time runs out.
+- **Pick as winner** ends the prediction, and pays out the viewers who picked that outcome.
+- **Cancel** ends the prediction, and gives everyone their Channel Points back.
+
+![Points coming in on a prediction, which is then closed and paid out to the viewers who picked Yes](/img/predictions/manage-prediction.gif)
+
+<Warning>
+Closing, picking a winner and canceling can't be undone.
+</Warning>
+
+## Presets
+
+A preset saves a prediction's title, outcomes and time to predict. Click **New preset** to create one, then **Start** next to it whenever you want to run it.
+
+![The New preset form, with a title, two outcomes and the time to predict](/img/predictions/new-preset.png)
+
+You can change the title, outcomes or time before it starts, without changing the saved preset.
+
+![Starting a prediction from a preset, with the title changed first](/img/predictions/start-preset.gif)
+
+You can save up to 10 presets per channel.
+
+## See who did what
+
+Every prediction and preset action taken in Fossabot is in the audit logs on your dashboard, with who took it. Actions taken on Twitch itself aren't listed.
+
+## Let moderators run predictions
+
+On the **Roles** page, open a role and find **Twitch predictions** under **Chat features**. Then pick how much access the role gets:
+
+| Access | What it allows |
+| --- | --- |
+| View | See the current prediction and your presets |
+| Manage | Start, close, pay out and cancel predictions, and create, edit and delete presets. Includes View |
+
+![The Twitch predictions access menu on a role](/img/predictions/roles.png)

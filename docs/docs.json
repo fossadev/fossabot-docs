@@ -65,7 +65,8 @@
                 "pages": [
                   "nukes/usage"
                 ]
-              }
+              },
+              "predictions/index"
             ]
           }
         ]
