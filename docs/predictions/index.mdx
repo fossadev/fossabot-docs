@@ -5,6 +5,8 @@ description: "Run Twitch Channel Points Predictions from your Fossabot dashboard
 
 Start, close and pay out [Twitch predictions](https://help.twitch.tv/s/article/channel-points-predictions) from your Fossabot dashboard, under **Modules** > **Predictions**. Save the ones you run often as presets, so nobody has to type them out live.
 
+![The Predictions page, with a running prediction on the left and saved presets on the right](/img/predictions/overview.png)
+
 Predictions only work on Twitch, and your channel needs Channel Points.
 
 ## Allow Fossabot to manage predictions
@@ -17,6 +19,8 @@ Fossabot needs the broadcaster's permission to run predictions on Twitch. If the
 2. Fill in the title and the outcomes.
 3. Pick how long viewers have to predict, from 30 seconds to 30 minutes.
 4. Click **Start**. The prediction starts on Twitch right away.
+
+![Filling in a title and two outcomes, then starting the prediction](/img/predictions/start-prediction.gif)
 
 | Option | Limit |
 | --- | --- |
@@ -33,6 +37,8 @@ The page shows the points and viewers on each outcome as they come in, including
 - **Pick as winner** ends the prediction, and pays out the viewers who picked that outcome.
 - **Cancel** ends the prediction, and gives everyone their Channel Points back.
 
+![Points coming in on a prediction, which is then closed and paid out to the viewers who picked Yes](/img/predictions/manage-prediction.gif)
+
 <Warning>
 Closing, picking a winner and canceling can't be undone, so Fossabot asks you to confirm first.
 </Warning>
@@ -41,7 +47,11 @@ Closing, picking a winner and canceling can't be undone, so Fossabot asks you to
 
 A preset saves a prediction's title, outcomes and time to predict. Click **New preset** to create one, then **Start** next to it whenever you want to run it. Saving a preset doesn't start it.
 
+![The New preset form, with a title, two outcomes and the time to predict](/img/predictions/new-preset.png)
+
 **Start** opens the prediction with everything filled in, so you can change the title, outcomes or time first. It only starts on Twitch when you click **Start** in that form, and your changes don't affect the saved preset.
+
+![Starting a prediction from a preset, with the title changed first](/img/predictions/start-preset.gif)
 
 You can save up to 10 presets per channel.
 
@@ -51,9 +61,11 @@ Every prediction and preset action taken in Fossabot is in the audit logs on you
 
 ## Let moderators run predictions
 
-Give people access with these permissions on the **Roles** page:
+On the **Roles** page, open a role and find **Twitch predictions** under **Chat features**. Then pick how much access the role gets:
 
-| Permission | What it allows |
+| Access | What it allows |
 | --- | --- |
-| View predictions | See the current prediction and your presets |
-| Manage predictions | Start, close, pay out and cancel predictions, and create, edit and delete presets |
+| View | See the current prediction and your presets |
+| Manage | Start, close, pay out and cancel predictions, and create, edit and delete presets. Includes View |
+
+![The Twitch predictions access menu on a role](/img/predictions/roles.png)
