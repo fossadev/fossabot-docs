@@ -66,3 +66,15 @@ This command takes **one** *optional* parameter that is a **message** to join th
     ```
     Add a message to join the queue: !join <message>
     ```
+
+* In case the queue doesn't take joins from chat, returns the following:
+
+    ```
+    This queue doesn't take joins from chat.
+    ```
+
+* In case the queue doesn't take joins from chat but takes them from a channel point reward (Twitch only), returns the following:
+
+    ```
+    This queue doesn't take joins from chat. Redeem the channel point reward to join.
+    ```
