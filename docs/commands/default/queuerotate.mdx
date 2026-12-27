@@ -5,13 +5,13 @@ description: "The !queuerotate default command swaps the first viewer who is up 
 
 Marks the first viewer who is up next in the channel's viewer queue as played, and picks the next viewer in line to replace them. The reply mentions each picked viewer.
 
-If the queue has an **Up next size**, open spots are filled first, and nobody is marked as played until up next is full.
+If the queue has an **Up next size** and up next isn't full, it fills the open spots instead, and nobody is marked as played.
 
 This command is only available to **Broadcasters** and **Moderators**.
 
 #### Parameters
 
-This command takes **one** *optional* parameter that is the **number** of viewers to swap, from 1 to 10. Defaults to 1 if not provided. Numbers above 10 swap 10 viewers, and it never picks more viewers than the **Up next size**.
+This command takes **one** *optional* parameter that is the **number** of viewers to pick, from 1 to 10. Numbers above 10 pick 10 viewers, and it never picks more viewers than the **Up next size**.
 
 #### Example Output
 
