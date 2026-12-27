@@ -1,34 +1,36 @@
 ---
 title: "!queuerotate"
-description: "The !queuerotate default command marks everyone who is up next in the channel's viewer queue as played, then picks the next viewers in line. Only broadcasters and moderators can use it."
+description: "The !queuerotate default command swaps the first viewer who is up next in the channel's viewer queue for the next one in line. Only broadcasters and moderators can use it."
 ---
 
-Marks everyone who is up next in the channel's viewer queue as played, then picks the next viewers in line. The reply mentions each picked viewer.
+Marks the first viewer who is up next in the channel's viewer queue as played, and picks the next viewer in line to replace them. The reply mentions each picked viewer.
+
+If the queue has an **Up next size**, open spots are filled first, and nobody is marked as played until up next is full.
 
 This command is only available to **Broadcasters** and **Moderators**.
 
 #### Parameters
 
-This command takes **one** *optional* parameter that is the **number** of viewers to pick, from 1 to 10. Defaults to 1 if not provided. Numbers above 10 pick 10 viewers.
+This command takes **one** *optional* parameter that is the **number** of viewers to swap, from 1 to 10. Defaults to 1 if not provided. Numbers above 10 swap 10 viewers, and it never picks more viewers than the **Up next size**.
 
 #### Example Output
 
 * `!queuerotate`
 
     ```
-    Up next: @UserA
+    Up next: @UserC. Marked UserA as played.
     ```
 
 * `!queuerotate 2`
 
     ```
-    Up next: @UserD, @UserB
+    Up next: @UserD, @UserE. Marked UserB, UserC as played.
     ```
 
-* `!queuerotate 2` *(nobody is waiting)*
+* `!queuerotate` *(up next has open spots)*
 
     ```
-    Marked 2 viewers as played. Nobody is waiting in the queue.
+    Up next: @UserF
     ```
 
 #### Error Output
@@ -45,7 +47,7 @@ This command takes **one** *optional* parameter that is the **number** of viewer
     There's no queue running right now.
     ```
 
-* In case nobody is up next or waiting in the queue, returns the following:
+* In case nobody is waiting in the queue, returns the following, and up next stays as it is:
 
     ```
     Nobody is waiting in the queue.
