@@ -1,0 +1,46 @@
+---
+title: "!queueplayed"
+description: "The !queueplayed default command marks a viewer, or everyone who is up next, as played in the channel's viewer queue. Only broadcasters and moderators can use it."
+---
+
+Marks viewers in the channel's viewer queue as played, which takes them out of the queue. They can join again if the queue allows it.
+
+This command is only available to **Broadcasters** and **Moderators**.
+
+#### Parameters
+
+This command takes **one** *optional* parameter that is the **username** of the viewer to mark as played. If no username is given, everyone who is up next is marked as played.
+
+#### Example Output
+
+* `!queueplayed`
+
+    ```
+    Marked 3 viewers as played.
+    ```
+
+* `!queueplayed username`
+
+    ```
+    Marked UserName as played.
+    ```
+
+#### Error Output
+
+* In case there is no queue running, returns the following:
+
+    ```
+    There's no queue running right now.
+    ```
+
+* In case no username is provided and nobody is up next, returns the following:
+
+    ```
+    Nobody is up next.
+    ```
+
+* In case the user is not in the queue, returns the following:
+
+    ```
+    username isn't in the queue.
+    ```
