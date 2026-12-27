@@ -151,6 +151,7 @@
               "commands/default/queuenext",
               "commands/default/queuerandom",
               "commands/default/queueplayed",
+              "commands/default/queuerotate",
               "commands/default/queueremove"
             ]
           },
