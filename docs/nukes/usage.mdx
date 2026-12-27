@@ -43,6 +43,8 @@ In addition to the GUI explained above, nukes can also be executed via the defau
 This command has the following syntax:
 > `!nuke <phrase|/RegExp/> <scrollback> <timeout|delete|ban>`
 
+The scrollback and timeout take a length such as `30s`, `10m`, `2h`, `1d` or `1w`, and units can be combined, for example `1h30m`. A number without a unit is read as seconds. If the scrollback isn't a valid length, or the last word isn't a valid length, `delete` or `ban`, Fossabot runs nothing and replies with the command's usage instead.
+
 ### Example Usage
 
 * `!nuke my bad phrase 3m 10m`
