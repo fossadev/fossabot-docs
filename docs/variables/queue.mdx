@@ -2,20 +2,20 @@
 title: "$(queue)"
 ---
 
-Returns information about the channel's current viewer queue, such as its title, how many people are waiting, who is up next, where a user is in line, and a link to the queue's public page.
+Returns information about the channel's current viewer queue, such as how many people are waiting, who is up next, where a user is in line, and a link to the queue's public page.
 
 ## Example Usage
 
 * A command with the name `!queueinfo` and a response of the following:
 
     ```
-    The $(queue.title) queue has $(queue.waiting_count) people waiting!
+    The queue has $(queue.waiting_count) people waiting!
     ```
 
     If triggered, could return the following response:
 
     ```
-    The League queue has 12 people waiting!
+    The queue has 12 people waiting!
     ```
 
 * A command with the name `!queuesize` and a response of the following:
@@ -64,30 +64,6 @@ Returns information about the channel's current viewer queue, such as its title,
 
     ```
     See who's waiting to play: https://fossabot.com/channelname/viewerqueue
-    ```
-
-## $(queue.title)
-
-Returns the title of the queue that is currently running.
-
-#### Parameters
-
-This variable does not take any parameters.
-
-#### Example Output
-
-* `$(queue.title)`
-
-    ```
-    League
-    ```
-
-#### Error Output
-
-* In case there is no queue running, returns the following:
-
-    ```
-    [Error: There's no queue running right now.]
     ```
 
 ## $(queue.waiting_count)
