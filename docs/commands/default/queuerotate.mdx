@@ -1,36 +1,36 @@
 ---
 title: "!queuerotate"
-description: "The !queuerotate default command swaps the first viewer who is up next in the channel's viewer queue for the next one in line. Only broadcasters and moderators can use it."
+description: "The !queuerotate default command swaps the viewers who are up next in the channel's viewer queue for the next ones in line. Only broadcasters and moderators can use it."
 ---
 
-Marks the first viewer who is up next in the channel's viewer queue as played, and picks the next viewer in line to replace them. The reply mentions each picked viewer.
+Marks the viewers who are up next in the channel's viewer queue as played, and picks the next viewers in line to replace them. The reply mentions each picked viewer.
 
-If the queue has an **Up next size** and up next isn't full, it fills the open spots instead, and nobody is marked as played.
+It picks as many viewers as the queue's **Up next size**, or as many as are up next now if no size is set. If too few viewers are waiting to replace everyone, those who have been up next the longest are replaced first, and the rest stay up next.
 
 This command is only available to **Broadcasters** and **Moderators**.
 
 #### Parameters
 
-This command takes **one** *optional* parameter that is the **number** of viewers to pick, from 1 to 10. Numbers above 10 pick 10 viewers, and it never picks more viewers than the **Up next size**.
+This command takes **one** *optional* parameter that is the **number** of viewers to pick, from 1 to 10. Use `!queuerotate 1` to swap one viewer at a time. Numbers above 10 pick 10 viewers, and it never picks more viewers than the **Up next size**.
 
 #### Example Output
 
-* `!queuerotate`
+* `!queuerotate` *(two viewers are up next)*
 
     ```
-    Up next: @UserC. Marked UserA as played.
+    Up next: @UserC, @UserD. Marked UserA, UserB as played.
     ```
 
-* `!queuerotate 2`
+* `!queuerotate 1`
 
     ```
-    Up next: @UserD, @UserE. Marked UserB, UserC as played.
+    Up next: @UserE. Marked UserC as played.
     ```
 
-* `!queuerotate` *(up next has open spots)*
+* `!queuerotate` *(nobody is up next, and the up next size is 2)*
 
     ```
-    Up next: @UserF
+    Up next: @UserF, @UserG
     ```
 
 #### Error Output
