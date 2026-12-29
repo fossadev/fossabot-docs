@@ -11,6 +11,8 @@ This command is only available to **Broadcasters** and **Moderators**.
 
 This command takes **one** *required* parameter that is the **game name** to set.
 
+On X, use one of X's own stream categories instead of a game. They're listed in the stream controls on your dashboard.
+
 #### Example Output
 
 * `!setgame Minecraft`
@@ -25,4 +27,10 @@ This command takes **one** *required* parameter that is the **game name** to set
 
     ```
     Error: Game doesn't seem to exist
+    ```
+
+* In case X doesn't have the category, returns the following:
+
+    ```
+    Error: X doesn't have this category
     ```
