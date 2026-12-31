@@ -9,6 +9,8 @@ Changes the currently played game on stream.
 
 This variable takes **one** *optional* parameter that is a **game** of what to set the stream directory to.
 
+On X, use one of X's own stream categories instead of a game. They're listed in the stream controls on your dashboard.
+
 ## Example Usage
 
 * A command with the name `!setgame` and a response of the following:
@@ -41,4 +43,10 @@ This variable takes **one** *optional* parameter that is a **game** of what to s
 
     ```
     [Error: Game does not exist on Twitch.]
+    ```
+
+* In case X doesn't have the category, returns the following:
+
+    ```
+    [Error: X doesn't have this category.]
     ```
