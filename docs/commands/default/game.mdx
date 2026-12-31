@@ -5,6 +5,8 @@ description: "The !game default command shows the game currently being played an
 
 Returns the current game being played and how long it has been played.
 
+On X, returns the category of the stream instead.
+
 <Info>
 **Steam Integration**
 
@@ -27,4 +29,16 @@ This command does not take any parameters.
 
     ```
     ChannelName is playing Minecraft (Play time: 2 hours and 15 minutes) | https://steamcommunity.com/app/123456
+    ```
+
+* `!game` (on X)
+
+    ```
+    Category for ChannelName: Gaming
+    ```
+
+* `!game` (on X, when the stream has no category)
+
+    ```
+    ChannelName hasn't picked a category
     ```

@@ -5,6 +5,8 @@ description: "The $(game) variable returns the current game directory of the bro
 
 Returns the current game directory a broadcaster is under, and optionally, how long Fossabot has tracked the broadcaster to be playing the game.
 
+On X, `$(game)` and `$(game.name)` return the category of the stream. They only work for the current broadcaster, and `$(game.playtime)` isn't available.
+
 ## $(game)
 
 An alias to `$(game.name)`.

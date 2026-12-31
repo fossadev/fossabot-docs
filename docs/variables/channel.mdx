@@ -109,6 +109,30 @@ This variable does not take any parameters.
     5305
     ```
 
+## $(channel.game)
+
+Returns the current game of a broadcaster. On X, returns the category of the stream.
+
+#### Parameters
+
+This variable does not take any parameters.
+
+#### Example Output
+
+* `$(channel.game)`
+
+    ```
+    Just Chatting
+    ```
+
+#### Error Output
+
+* In case there is no game set, returns the following:
+
+    ```
+    <no game>
+    ```
+
 ## $(channel.id)
 
 Returns the internal **Fossabot ID** of a broadcaster, **not to be confused with the Twitch ID**.
