@@ -204,9 +204,11 @@ Returns the **Fossabot channel URL** of a broadcaster. This is useful for linkin
 <Info>
 **Fossabot slugs might not match a broadcaster's username!**
 
-It's important to note that just like Twitch, Fossabot has to ensure that all channel URLs on the platform remain unique. Therefore we handle cases where someone may have had the same name as you on Twitch before in a special way.
+Just like Twitch, Fossabot has to ensure that all channel URLs on the platform remain unique. If someone else already has your name on Fossabot, you get a slug with a random number after it.
 
-For example, someone named **`bob`** logged into Fossabot. Later, **`bob`** namechanged to **`bob123`** and never logged into Fossabot again. If you changed your username to **`bob`** and tried to log into Fossabot, you would likely get a randomly generated channel slug such as **`bob_2353`**.
+For example, someone named **`bob`** on Twitch uses Fossabot. If you're named **`bob`** on Kick and log into Fossabot, you would get a slug such as **`bob-235`**.
+
+If you change your username, your slug changes with it the next time you log into Fossabot, or within about a day if you don't. Links with your old slug stop working.
 
 If you believe that your channel name is available and that the user that has taken your name is inactive, feel free to [**reach out to us on Discord**](https://fossabot.com/discord) and we might be able to help you obtain your original channel slug.
 </Info>
